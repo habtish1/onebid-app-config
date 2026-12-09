@@ -1,6 +1,6 @@
 {
   "android": {
-    "enabled": false,
+    "enabled": true,
     "message": {
       "en": "The app is closed for maintenance right now. Please check back soon.",
       "am": "መተግበሪያው ለጥገና ለጊዜው ተዘግቷል። እባክዎ ትንሽ ቆይተው ይሞክሩ።"
