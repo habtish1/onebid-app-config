@@ -1,0 +1,38 @@
+{
+  "android": {
+    "enabled": true,
+    "message": {
+      "en": "The app is closed for maintenance right now. Please check back soon.",
+      "am": "መተግበሪያው ለጥገና ለጊዜው ተዘግቷል። እባክዎ ትንሽ ቆይተው ይሞክሩ።"
+    },
+    "notice": {
+      "en": "",
+      "am": ""
+    },
+    "min_build": 0,
+    "latest_build": 2,
+    "update_url": "https://onebid.et",
+    "update_message": {
+      "en": "A new version of the app is available.",
+      "am": "አዲስ የመተግበሪያው ስሪት ቀርቧል።"
+    }
+  },
+  "ios": {
+    "enabled": true,
+    "message": {
+      "en": "The app is closed for maintenance right now. Please check back soon.",
+      "am": "መተግበሪያው ለጥገና ለጊዜው ተዘግቷል። እባክዎ ትንሽ ቆይተው ይሞክሩ።"
+    },
+    "notice": {
+      "en": "",
+      "am": ""
+    },
+    "min_build": 0,
+    "latest_build": 0,
+    "update_url": "https://onebid.et",
+    "update_message": {
+      "en": "A new version of the app is available.",
+      "am": "አዲስ የመተግበሪያው ስሪት ቀርቧል።"
+    }
+  }
+}
