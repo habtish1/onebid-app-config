@@ -18,7 +18,7 @@
     }
   },
   "ios": {
-    "enabled": false,
+    "enabled": true,
     "message": {
       "en": "The app is closed for maintenance right now. Please check back soon.",
       "am": "መተግበሪያው ለጥገና ለጊዜው ተዘግቷል። እባክዎ ትንሽ ቆይተው ይሞክሩ።"
@@ -27,7 +27,7 @@
       "en": "",
       "am": ""
     },
-    "min_build": 0,
+    "min_build": 2,
     "latest_build": 0,
     "update_url": "https://onebid.et",
     "update_message": {
