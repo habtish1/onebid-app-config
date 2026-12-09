@@ -6,11 +6,11 @@
       "am": "መተግበሪያው ለጥገና ለጊዜው ተዘግቷል። እባክዎ ትንሽ ቆይተው ይሞክሩ።"
     },
     "notice": {
-      "en": "",
-      "am": ""
+      "en": "Test notice: maintenance tonight at 10 pm.",
+      "am": "የሙከራ ማስታወቂያ፦ ዛሬ ማታ 4 ሰዓት ጥገና ይኖራል።"
     },
-    "min_build": 3,
-    "latest_build": 2,
+    "min_build": 0,
+    "latest_build": 3,
     "update_url": "https://onebid.et",
     "update_message": {
       "en": "A new version of the app is available.",
